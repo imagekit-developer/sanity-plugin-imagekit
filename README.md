@@ -43,7 +43,7 @@ ImageKit is a complete media storage, optimization, and transformation solution 
 
 Before you begin, you need:
 
-- A Sanity Studio project (v3 or later)
+- A Sanity Studio v6 (6.27 or later) or v7 project
 - Node.js and npm/yarn installed
 - An [ImageKit account](https://imagekit.io/registration/) (sign up if you don't have one)
 
